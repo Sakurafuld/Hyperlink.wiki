@@ -12,41 +12,27 @@
 {
   "type": "hyperdaimc:shaped_desk",
   "pattern": [
-    "SSRRRRRSS",
-    "S RRRRR S",
-    "d  RRR  d",
-    "S       S",
-    "H       H",
-    "S       S",
-    "d  DBD  d",
-    "S  DFD  S",
-    "SSSHHHSSS"
+    "    S    ",
+    "    D    ",
+    "   DDD   ",
+    "SDDDDDDDS",
+    " DDDSDDD ",
+    "  DDDDD  ",
+    " DDD DDD ",
+    " DD   DD ",
+    "SD     DS"
   ],
   "key": {
     "S": {
-      "item": "hyperdaimc:soul"
-    },
-    "R": {
-      "item": "minecraft:redstone_block"
-    },
-    "H": {
-      "item": "minecraft:hopper"
-    },
-    "d": {
-      "item": "minecraft:diamond"
+      "item": "minecraft:stone"
     },
     "D": {
-      "item": "minecraft:diamond_block"
-    },
-    "B": {
-      "item": "hyperdaimc:bug_star"
-    },
-    "F": {
-      "item": "minecraft:furnace"
+      "item": "minecraft:dirt"
     }
   },
   "result": {
-    "item": "hyperdaimc:materializer"
+    "item": "minecraft:diamond_block",
+    "count": 64
   },
 // "minecraft": true (Optional)
 // "hideFromJei": true (Optional)
