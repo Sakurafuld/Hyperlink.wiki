@@ -2,8 +2,8 @@
 ## Shaped Gamacrafting
 ### Properties
 * `type`:`hyperdaimc:shaped_desk`
-* `pattern`=`array[]`-List the key patterns for item placement in the same way as vanilla `shaped_crafting` (9 * 9 is the size limit).
-* `key`=`object{}`-Describe the key and item map in the same way as vanilla `shaped_crafting`.
+* `pattern`=`array[]`-List the key patterns for ingredient placement in the same way as vanilla `shaped_crafting` (9 * 9 is the size limit).
+* `key`=`object{}`-Describe the key and ingredient map in the same way as vanilla `shaped_crafting`.
 * `result`=`object{}`-Describe the resulting item in the same way as vanilla `shaped_crafting`.
 * (Optional)`minecraft`=`boolean`-Use a special crafting method that involves mining Gamacrafter (Default: false).
 * (Optional)`hideFromJei`=`boolean`-Do not show recipes to Jei (Default: false).
@@ -38,3 +38,10 @@
 // "hideFromJei": true (Optional)
 }
 ```
+## Shapeless Gamacrafting
+### Properties
+* `type`:`hyperdaimc:shapeless_desk`
+* Either one is required-
+* * `ingredients`=`array[]`-
+* * `values`
+* * * `exclusion`
