@@ -33,7 +33,7 @@
   "result": {
     "item": "minecraft:diamond_block",
     "count": 64
-  },
+  }
 // "minecraft": true (Optional)
 // "hideFromJei": true (Optional)
 }
