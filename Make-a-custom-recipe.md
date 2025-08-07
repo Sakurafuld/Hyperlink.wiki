@@ -41,7 +41,7 @@
 ## Shapeless Gamacrafting
 ### Properties
 * `type`:`hyperdaimc:shapeless_desk`
-* Either one is required-
-* * `ingredients`=`array[]`-
-* * `values`
-* * * `exclusion`
+* Either one is required
+* -`ingredients`=`array[]`-
+* -`values`
+* --(Optional)`exclusion`
