@@ -1,5 +1,3 @@
-![](https://media.forgecdn.net/attachments/description/null/description_51373c86-89c1-48cf-b246-43aa8e7fea78.png)
-
 ## Hyper contents can be configured or disabled in config/hyperdaimc-common.toml
 
 ### <details><summary>_Complete damage nullification!_「Muteki Star」![](https://media.forgecdn.net/attachments/description/null/description_e6907b42-11ea-4e4f-9d80-e1c0b6b4935b.png)</summary><div>
