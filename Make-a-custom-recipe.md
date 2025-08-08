@@ -1,3 +1,5 @@
+<details><summary>[Work in process]</summary><div>
+
 # How to write json files
 ## Shaped Gamacrafting
 ### Properties
@@ -48,3 +50,5 @@
 * `result`=`object{}`-Describe the resulting item in the same way as vanilla `shapeless_crafting`.
 * (Optional)`minecraft`=`boolean`-Use a special crafting method that involves mining Gamacrafter (Default: false).
 * (Optional)`hideFromJei`=`boolean`-Do not show recipes to Jei (Default: false).
+
+</div></details>
