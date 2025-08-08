@@ -1,4 +1,5 @@
-## Config useful for Mod customization that can be set in the hyperdaimc-common.toml file (All values are the default values in 1.20.1)
+## Config useful for Mod customization
+(Can be set in the hyperdaimc-common.toml file and all values are the default values in 1.20.1)
 
 ### [Fumetsu]
 - Enable recipes = true
@@ -22,7 +23,8 @@
 - Tag blacklist = [ "forge:ingots", "forge:gems", "forge:storage_blocks", "forge:nuggets", "hyperdaimc:essences", "hyperdaimc:cores", "hyperdaimc:gists", "tconstruct:anvil_metal" ]
   - Specify tags to ignore when searching recipes
 
-## Events (All are fired by MinecraftForge.EVENTS_BUS)
+## Events
+(All are fired by MinecraftForge.EVENTS_BUS)
 ### MaterializerRecipeEvent.Load
 - Fired when the Materializer loads recipes
   - `getLevel()`-Returns the Level of the Materializer being loaded
