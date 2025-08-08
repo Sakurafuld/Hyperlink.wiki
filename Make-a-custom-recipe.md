@@ -1,6 +1,6 @@
 # How to write json files
 ## Shaped Gamacrafting
-### Properties
+**Properties**
 * `type`:`hyperdaimc:shaped_desk`
 * `pattern`=`array[]`-List the key patterns for ingredient placement in the same way as vanilla `shaped_crafting` (9 * 9 is the size limit).
 * `key`=`object{}`-Describe the key and ingredient map in the same way as vanilla `shaped_crafting`.
@@ -44,7 +44,7 @@
 
 
 ## Shapeless Gamacrafting
-### Properties
+**Properties**
 * `type`:`hyperdaimc:shapeless_desk`
 * Either one is required
   * `ingredients`=`array[]`-List ingredients in the same way as vanilla `shapeless_crafting` (81 is the size limit).
