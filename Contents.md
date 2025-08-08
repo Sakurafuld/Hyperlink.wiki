@@ -1,6 +1,6 @@
 ## Hyper contents can be configured or disabled in config/hyperdaimc-common.toml
-
-### <details><summary>_Complete damage nullification!_「Muteki Star」![](https://media.forgecdn.net/attachments/description/null/description_e6907b42-11ea-4e4f-9d80-e1c0b6b4935b.png)</summary><div>
+### _Complete damage nullification!_
+#### <details><summary>「Muteki Star」![](https://media.forgecdn.net/attachments/description/null/description_e6907b42-11ea-4e4f-9d80-e1c0b6b4935b.png)</summary><div>
 
 *   This item is activated by placing it on a hotbar, in an armor slot (from command, etc.), or in an additional slot dedicated to it if the Curios mod is installed.
 *   Health does not decrease.
