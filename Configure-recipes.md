@@ -27,11 +27,11 @@
 (All are fired by MinecraftForge.EVENTS_BUS)
 ### MaterializerRecipeEvent.Load
 - Fired when the Materializer loads recipes
-  - `getLevel()`-Returns the Level of the Materializer being loaded
-  - `getSearched()`-Returns a modifiable set of recipes loaded from the config settings
+  - `Level getLevel()`-Returns the Level of the Materializer being loaded
+  - `Set<Recipe<?>> getSearched()`-Returns a modifiable set of recipes loaded from the config settings
 ### MaterializerRecipeEvent.Add
 - Fired when the Materializer adds a recipe
 - Cancelable
-  - `getLevel()`-Returns the Level of the Materializer being loaded
-  - `getRecipe()`-Return the recipe to be added
-  - `getIngredients()`-Returns a modifiable list of material items in recipes that result in materializer processing results
+  - `Level getLevel()`-Returns the Level of the Materializer being loaded
+  - `Recipe<?> getRecipe()`-Return the recipe to be added
+  - `List<ItemStack> getIngredients()`-Returns a modifiable list of material items in recipes that result in materializer processing results
