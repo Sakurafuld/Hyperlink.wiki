@@ -9,7 +9,8 @@
 * `result`=`object{}`-Describe the resulting item in the same way as vanilla `shaped_crafting`.
 * (Optional)`minecraft`=`boolean`-Use a special crafting method that involves mining Gamacrafter (Default: false).
 * (Optional)`hideFromJei`=`boolean`-Do not show recipes to Jei (Default: false).
-### Example
+### <details><summary>Example</summary><div>
+
 ```
 {
   "type": "hyperdaimc:shaped_desk",
@@ -40,6 +41,10 @@
 // "hideFromJei": true (Optional)
 }
 ```
+
+</div></details>
+
+
 ## Shapeless Gamacrafting
 ### Properties
 * `type`:`hyperdaimc:shapeless_desk`
@@ -50,5 +55,50 @@
 * `result`=`object{}`-Describe the resulting item in the same way as vanilla `shapeless_crafting`.
 * (Optional)`minecraft`=`boolean`-Use a special crafting method that involves mining Gamacrafter (Default: false).
 * (Optional)`hideFromJei`=`boolean`-Do not show recipes to Jei (Default: false).
+### <details><summary>Example</summary><div>
 
+```
+{
+  "type": "hyperdaimc:shapeless_desk",
+  "ingredients": [
+    {
+      "item": "minecraft:stone"
+    },
+    {
+      "item": "minecraft:dirt"
+    },
+    {
+      "item": "minecraft:dirt"
+    },
+    {
+      "item": "minecraft:dirt"
+    },
+    {
+      "item": "minecraft:dirt"
+    },
+    {
+      "item": "minecraft:dirt"
+    },
+    {
+      "item": "minecraft:dirt"
+    },
+    {
+      "item": "minecraft:dirt"
+    },
+    {
+      "item": "minecraft:dirt"
+    },
+    {
+      "item": "minecraft:dirt"
+    }
+  ],
+  "result": {
+    "item": "minecraft:diamond_block",
+    "count": 64
+  }
+}
+// "minecraft": true (Optional)
+// "hideFromJei": true (Optional)
+```
+</div></details>
 </div></details>
