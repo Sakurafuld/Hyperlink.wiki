@@ -1,4 +1,4 @@
-# How to write json files
+# How to write JSON files
 ## Shaped Gamacrafting
 **Properties**
 * `type`:`hyperdaimc:shaped_desk`
