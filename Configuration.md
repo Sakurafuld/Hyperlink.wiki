@@ -18,7 +18,7 @@
   - Specify the items that can be used as fuel for the materializer, along with the number of times they can be used
   - Write the item ID on the left side of the = and the number of times on the right side
   - The item ID can also be used as a tag ID by adding a # at the beginning
-- Recipe blacklist = [ "hyperdaimc:game_orb", "hyperdaimc:hyper/muteki", "hyperdaimc:hyper/novel", "hyperdaimc:hyper/chronicle", "hyperdaimc:hyper/paradox", "hyperdaimc:hyper/vrx" ]
+- Recipe blacklist = [ "hyperdaimc:nether_star", "hyperdaimc:desk", "hyperdaimc:game_orb", "hyperdaimc:hyper/muteki", "hyperdaimc:hyper/novel", "hyperdaimc:hyper/chronicle", "hyperdaimc:hyper/paradox", "hyperdaimc:hyper/vrx" ]
   - Specify recipes to ignore when searching recipes
 - Tag blacklist = [ "forge:ingots", "forge:gems", "forge:storage_blocks", "forge:nuggets", "hyperdaimc:essences", "hyperdaimc:cores", "hyperdaimc:gists", "tconstruct:anvil_metal" ]
   - Specify tags to ignore when searching recipes
