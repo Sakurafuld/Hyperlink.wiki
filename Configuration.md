@@ -29,6 +29,7 @@
 - Fired when the Materializer loads recipes
   - `Level getLevel()`-Returns the Level of the Materializer being loaded
   - `Set<Recipe<?>> getSearched()`-Returns a modifiable set of recipes loaded from the config settings
+  - `void addSimple(ItemStack, List<ItemStack>)`-Add a simple materialization recipe
 ### MaterializerRecipeEvent.Add
 - Fired when the Materializer adds a recipe
 - Cancelable
