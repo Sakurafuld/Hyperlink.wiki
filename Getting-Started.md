@@ -5,6 +5,8 @@
 * Assemble Born Souls and Fumetsu Skulls, hold a God Sigil in your hand, then sneak and right-click to summon Fumetsu Wither. Then log out and obtain Bug Stars.
 * Craft Gamacrafter and Z-MAX Materializer, then just enjoy watching the animation while crafting away!
 
+***
+
 ### Gamacrafter
 ![](https://github.com/user-attachments/assets/090cac9f-06ec-4b99-b0b5-e36d60d3a60c)
 * A special 9x9 crafting tabe with a GUI animation.
