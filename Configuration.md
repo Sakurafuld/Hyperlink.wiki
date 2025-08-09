@@ -1,4 +1,4 @@
-## Config useful for Mod customization
+## Configs useful for Mod customization
 (Can be set in the hyperdaimc-common.toml file and all values are the default values in 1.20.1)
 
 ### [Fumetsu]
