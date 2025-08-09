@@ -1,5 +1,3 @@
-<details><summary>[WIP]</summary><div>
-
 ### Tutorial
 * Obtain a God Sigil from a drop from Wither or some loot chests.
 * Craft a Chemical-MAX using a brewing recipe with a God Sigil, throw it at zombies, and obtain Born Souls.
@@ -24,6 +22,4 @@
 ![](https://github.com/user-attachments/assets/d333ccd6-0a23-448f-896d-c6372b699b46)
 * A machine with a GUI animation that allows unlimited extraction of materials from items.
 * [Various settings available](https://github.com/Sakurafuld/Hyperlink/wiki/Configuration).
-
-</div></details>
 
