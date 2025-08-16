@@ -55,7 +55,8 @@
 * ![](https://media.forgecdn.net/attachments/description/null/description_ff3eb8b1-ac9e-45f1-bb3d-ba0e259e3897.png)
 * Right-clicking on your player model in inventory will open a GUI for yourself.
 * Closing the GUI will cause the configured items, fluids, energy, and even gases if Mekanism mod has been introduced, to be supplied to the Capability of the targeted block or entity from the specified direction.
-* Change the direction to supply by clicking on the text to the right.
+* Change the supply direction on the current page to by clicking on the text to the right.
+* Change pages by clicking on the text to the left.
 * Clicking on an item overlaid on the upper slot allows it to be registered.
 * If the item is a container of energy, fluid, or gas, it will be given priority for registration, but a middle-click will register the item itself.
 * Registration can be done through JEI or REI, even if you do not have the actual item. (if it is an item, you can place it directly in your inventory)
