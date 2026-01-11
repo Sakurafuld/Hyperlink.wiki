@@ -32,7 +32,7 @@
 * While sneaking, click to select offset position on the face of the block. (configurable)
 * L-Click at a protected area to unprotect it.
 * Stops non-owner block placement and destroying. (configurable)
-* Depending on config, stops interaction with the block like in Adventure mode. (configurable, disabled by default)
+* Depending on config, stops interaction with block like in Adventure mode. (configurable, disabled by default)
 
 </div></details>
 
@@ -63,14 +63,16 @@
 
 * R-CLick on a block or a entity to open VRX.
 * ![](https://media.forgecdn.net/attachments/description/null/description_ff3eb8b1-ac9e-45f1-bb3d-ba0e259e3897.png)
-* Right-clicking on your player model in inventory will open a GUI for yourself.
-* Closing the GUI will cause the configured items, fluids, energy, and even gases if Mekanism mod has been introduced, to be supplied to the Capability of the targeted block or entity from the specified direction.
-* Change the supply direction on the current page to by clicking on the text to the right.
-* Change pages by clicking on the text to the left.
-* Clicking on an item overlaid on the upper slot allows it to be registered.
-* If the item is a container of energy, fluid, or gas, it will be given priority for registration, but a middle-click will register the item itself.
-* Registration can be done through JEI or REI, even if you do not have the actual item. (if it is an item, you can place it directly in your inventory)
-* Clicking on the same item over and over with the same item increases the item being placed by the number of items you are holding. (or ten times that number if you hold down the shift key)
+* Close the gui to set VRX to the target.
+* L-Click on a block or a entity to remove its VRX.
+* R-CLick on the player model in the gui to open VRX for yourself.
+* Configurables: Item, Fluid, ForgeEnergy, Gas(Mekanism), Source(ArsNouveau), Mana(Botania), Mana(Iron'sSpellsn'Spellbooks), EMC(ProjectE).
+* Click on the text to the right to change the supply direction on the current page.
+* Click on the text to the left to switch pages.
+* Click on an item stacked in upper slots to register it.
+* If the item is a container, registering the container takes priority. M-Click to register the item itself.
+* Can configure VRX using JEI (or something similar), even if you don't have the actual item. (For items, you can place it directly in your inventory)
+* Click on a placed item with the same item to increase the count of the placed item by the count of the holding item. (or ten times that count if you hold shift)
 * Mouse scrolling can increase or decrease the number of items one by one. (in larger units if you hold down the shift key)
 * Right-clicking can be used to set the number of items to half the number of items.
 * Middle-clicking on a registered item allows you to copy the actual item as in creative mode. (if it is a fluid, then the bucket containing it)
