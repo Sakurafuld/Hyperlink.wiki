@@ -18,8 +18,8 @@
 
 * L-Click to kill all nearby entities within your field of view.
 * While sneaking, click to target a single entity. (configurable)
-* Allow rare loot and experience drops, and Enchantment abilities works.
-* Provides the modifier for Tinker's Construct
+* Allow rare loot and experience drops, and Enchantment abilities work.
+* Provides the modifier for Tinker's Construct.
 
 </div></details>
 
@@ -41,10 +41,16 @@
 ### _Ultimate block destruction!_ ![](https://media.forgecdn.net/attachments/description/null/description_7549d005-c06a-48b2-8e11-2648856d97b7.png)
 <details><summary>「Pickdox」</summary><div>
 
-* Holding this item in your hand and clicking on it destroys the block in front of you.
-* Clicking while crouching destroys the blocks one by one. (configurable)
-* Can destroy fluids. (configurable)
-* Enchantment ability works.
+* L-Click to mine blocks in front of you.
+* While sneaking, click to mine blocks one by one. (configurable)
+* Can mine fluids. (configurable)
+* Enchantment abilities work.
+* Dropped items (or experiences) go into your inventory. if not, they go inside this item.
+* Hold and throw this to transport internal items to the targeted storage block.
+* R-Click at a start point and an end point to create a Combo chain.
+* M-Click at a combo chain to create Combo cluster.
+* R-Click while sneaking to remove a chain or a cluster.
+* Provides the modifier for Tinker's Construct.
 
 </div></details>
 
