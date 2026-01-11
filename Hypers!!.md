@@ -6,7 +6,7 @@
 * Place this item on hotbar or curios slot to activate.
 * Health does not decrease.
 * Protects you from item theft by some mods. (Ice and Fire, IntegratedDynamics, PneumaticCraft, Extra Botany... )
-* Protects you from command selectors. (configurable)
+* Protects you from command selectors. (Configurable)
 
 
 </div></details>
@@ -17,7 +17,7 @@
 <details><summary>「Novelcalibur」</summary><div>
 
 * L-Click to kill all nearby entities within your field of view.
-* While sneaking, click to target a single entity. (configurable)
+* While sneaking, click to target a single entity. (Configurable)
 * Allow rare loot and experience drops, and Enchantment abilities work.
 * Provides the modifier for Tinker's Construct.
 
@@ -29,10 +29,10 @@
 <details><summary>「Chroniclock」</summary><div>
 
 * R-Click at a start point and an end point to protect that area.
-* While sneaking, click to select offset position on the face of the block. (configurable)
+* While sneaking, click to select offset position on the face of the block. (Configurable)
 * L-Click at a protected area to unprotect it.
-* Stops non-owner block placement and destroying. (configurable)
-* Depending on config, stops interaction with block like in Adventure mode. (configurable, disabled by default)
+* Stops non-owner block placement and destroying. (Configurable)
+* Depending on config, stops interaction with block like in Adventure mode. (Configurable, disabled by default)
 
 </div></details>
 
@@ -42,8 +42,8 @@
 <details><summary>「Pickdox」</summary><div>
 
 * L-Click to mine blocks in front of you.
-* While sneaking, click to mine blocks one by one. (configurable)
-* Can mine fluids. (configurable)
+* While sneaking, click to mine blocks one by one. (Configurable)
+* Can mine fluids. (Configurable)
 * Enchantment abilities work.
 * Dropped items (or experiences) go into your inventory. if not, they go inside this item.
 * Hold and throw this to transport internal items to the targeted storage block.
@@ -72,10 +72,10 @@
 * Click on an item stacked in upper slots to register it.
 * If the item is a container, registering the container takes priority. M-Click to register the item itself.
 * Can configure VRX using JEI (or something similar), even if you don't have the actual item. (For items, you can place it directly in your inventory)
-* Click with the same item to increase the item count by the count of the holding item. (or ten times that count if you hold shift)
-* Scroll to increase or decrease the item count one by one (In larger increments if you hold shift)
-* Right-clicking can be used to set the number of items to half the number of items.
-* Middle-clicking on a registered item allows you to copy the actual item as in creative mode. (if it is a fluid, then the bucket containing it)
+* Click with the same item to increase the item count by the count of the holding item. (Or ten times that count if you hold shift)
+* Scroll to increase or decrease the item count one by one. (In larger increments if you hold shift)
+* R-Click to set the item count to half.
+* M-Click on a registered item to copy the actual item as in Creative mode. (If it's a fluid, copy the bucket item containing it)
 * Left-clicking on a block or entity with V.R.X. to delete it.
 
 </div></details>
