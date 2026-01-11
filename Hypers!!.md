@@ -76,7 +76,6 @@
 * Scroll to increase or decrease the item count one by one. (In larger increments if you hold shift)
 * R-Click to set the item count to half.
 * M-Click on a registered item to copy the actual item as in Creative mode. (If it's a fluid, copy the bucket item containing it)
-* Left-clicking on a block or entity with V.R.X. to delete it.
 
 </div></details>
 
