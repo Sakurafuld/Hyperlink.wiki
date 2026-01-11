@@ -5,5 +5,5 @@
   * [Hypers!!](https://github.com/Sakurafuld/Hyperlink/wiki/Hypers!!)
 
 * ## For those who want to customize this mod
-  * [Make a Custom recipe](https://github.com/Sakurafuld/Hyperlink/wiki/Make-a-custom-recipe)
+  * [Make Custom recipes](https://github.com/Sakurafuld/Hyperlink/wiki/Make-custom-recipes)
   * [Configuration](https://github.com/Sakurafuld/Hyperlink/wiki/Configuration)
