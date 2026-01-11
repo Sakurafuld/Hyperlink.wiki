@@ -72,8 +72,8 @@
 * Click on an item stacked in upper slots to register it.
 * If the item is a container, registering the container takes priority. M-Click to register the item itself.
 * Can configure VRX using JEI (or something similar), even if you don't have the actual item. (For items, you can place it directly in your inventory)
-* Click on a placed item with the same item to increase the count of the placed item by the count of the holding item. (or ten times that count if you hold shift)
-* Mouse scroll to increase or decrease the item count one by one (In larger increments if you hold shift)
+* Click with the same item to increase the item count by the count of the holding item. (or ten times that count if you hold shift)
+* Scroll to increase or decrease the item count one by one (In larger increments if you hold shift)
 * Right-clicking can be used to set the number of items to half the number of items.
 * Middle-clicking on a registered item allows you to copy the actual item as in creative mode. (if it is a fluid, then the bucket containing it)
 * Left-clicking on a block or entity with V.R.X. to delete it.
