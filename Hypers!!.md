@@ -28,11 +28,11 @@
 ### _Absolute block protection!_ ![](https://media.forgecdn.net/attachments/description/null/description_200e4e5c-7ffd-4bb8-88ab-80245321807b.png)
 <details><summary>「Chroniclock」</summary><div>
 
-* Holding this item in your hand and right-clicking on the start and end points will protect that area.
-* Right-clicking while crouching allows selection of offset points on the face of the block. (configurable)
-* Holding this item in your hand and clicking on the protected area will remove the protection.
+* R-Click at a start point and an end point to protect that area.
+* While sneaking, click to select offset position on the face of the block. (configurable)
+* L-Click at a protected area to unprotect it.
 * Stops non-owner block placement and destroying. (configurable)
-* Depending on the configuration, stop interacting with the block as in adventure mode. (configurable, disabled by default)
+* Depending on config, stops interaction with the block like in Adventure mode. (configurable, disabled by default)
 
 </div></details>
 
