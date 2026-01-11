@@ -85,11 +85,11 @@
 <details><summary>「Fumetsu Wither」</summary><div>
 
 ![](https://media.forgecdn.net/attachments/description/null/description_39e6526d-6e00-4f9e-adeb-6a0daae2ac9b.png)
-* When one of the players dies, logs in, logs out, etc., this entity logs out of this world and drops Bug Stars in its place. 
+* When a player dies, logs in, logs out, etc., this entity logs out of the world and drops Bug Stars in its place. 
 * Attacks against this entity are nullified by「Muteki Star」.
 * Attacks by this entity are by「Novelcalibur」.
 * This entity can slip through walls.
-* This entity does nothing at the time it is summoned and drifts in the air.
+* This entity does nothing when summoned, merely drifting in midair.
 * Once this entity is harmed, it will start genociding the surrounding entities. (with priority given to the player)
 
 </div></details>
