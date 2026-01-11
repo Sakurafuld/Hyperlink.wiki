@@ -90,6 +90,6 @@
 * Attacks by this entity are by「Novelcalibur」.
 * This entity can slip through walls.
 * This entity does nothing when summoned, merely drifting in midair.
-* Once this entity is harmed, it will start genociding the surrounding entities. (with priority given to the player)
+* Once this entity is harmed, it will start genociding againist surrounding entities. (prioritizing the player above all others)
 
 </div></details>
