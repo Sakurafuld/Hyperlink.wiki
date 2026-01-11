@@ -3,10 +3,11 @@
 ### _Complete damage nullification!_ ![](https://media.forgecdn.net/attachments/description/null/description_e6907b42-11ea-4e4f-9d80-e1c0b6b4935b.png)
 <details><summary>「Muteki Star」</summary><div>
 
-* This item is activated by placing it on a hotbar, in an armor slot (from command, etc.), or in an additional slot dedicated to it if the Curios mod is installed.
+* Place this item on hotbar to activate.
 * Health does not decrease.
-* Not selected by the command selector. (configurable)
-* Gives resistance to robbery of items by some mods. (Ice and Fire, IntegratedDynamics, PneumaticCraft and Extra Botany)
+* Protects you from item theft by some mods. (Ice and Fire, IntegratedDynamics, PneumaticCraft, Extra Botany... )
+* Protects you from command selectors. (configurable)
+
 
 </div></details>
 
