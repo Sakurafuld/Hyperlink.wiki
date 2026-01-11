@@ -1,4 +1,4 @@
-# (Currently editing v3.0) Welcome to the Hyperlink wiki!
+# Welcome to the Hyperlink wiki! (Includes information for v3.0)
 ![](https://media.forgecdn.net/attachments/description/null/description_51373c86-89c1-48cf-b246-43aa8e7fea78.png)
 * ## About this Mod
   * [Getting Started](https://github.com/Sakurafuld/Hyperlink/wiki/Getting-Started)
