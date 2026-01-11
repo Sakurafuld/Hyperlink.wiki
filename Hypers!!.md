@@ -49,7 +49,7 @@
 * Hold and throw this to transport internal items to the targeted storage block.
 * R-Click at a start point and an end point to create a Combo chain.
 * L-CLick a combo chain to mine all chained blocks.
-* M-Click at a combo chain to create Combo cluster.
+* M-Click at a combo chain to get a Combo cluster.
 * L-CLick with a combo cluster to chain blocks overlapping the cluster and mine all chained blocks.
 * R-Click while sneaking to remove a chain or a cluster.
 * Provides the modifier for Tinker's Construct.
@@ -61,7 +61,7 @@
 ### _Infinite resource supply!_ ![](https://media.forgecdn.net/attachments/description/null/description_9a0ac7d4-8e00-4b24-88da-b08abec02186.png)
 <details><summary>「V.R.X.」</summary><div>
 
-* Holding this item in your hand and right-clicking on a block or entity opens the GUI.
+* R-CLick on a block or a entity to open VRX.
 * ![](https://media.forgecdn.net/attachments/description/null/description_ff3eb8b1-ac9e-45f1-bb3d-ba0e259e3897.png)
 * Right-clicking on your player model in inventory will open a GUI for yourself.
 * Closing the GUI will cause the configured items, fluids, energy, and even gases if Mekanism mod has been introduced, to be supplied to the Capability of the targeted block or entity from the specified direction.
