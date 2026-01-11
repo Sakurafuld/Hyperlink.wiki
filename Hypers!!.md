@@ -3,7 +3,7 @@
 ### _Complete damage nullification!_ ![](https://media.forgecdn.net/attachments/description/null/description_e6907b42-11ea-4e4f-9d80-e1c0b6b4935b.png)
 <details><summary>「Muteki Star」</summary><div>
 
-* Place this item on hotbar to activate.
+* Place this item on hotbar or curios slot to activate.
 * Health does not decrease.
 * Protects you from item theft by some mods. (Ice and Fire, IntegratedDynamics, PneumaticCraft, Extra Botany... )
 * Protects you from command selectors. (configurable)
@@ -16,9 +16,10 @@
 ### _Instant death attack!_ ![](https://media.forgecdn.net/attachments/description/null/description_f509e1c2-8ac5-48a5-bddd-afd7be4d3e7a.png)
 <details><summary>「Novelcalibur」</summary><div>
 
-* Holding this item in your hand and clicking on it will kill all entities in the vicinity of your line of sight.
-* Clicking while crouching kills only the one that overlaps your line of sight. (configurable)
-* Enchantment ability works.
+* L-Click to kill all nearby entities within your field of view.
+* While sneaking, click to target a single entity. (configurable)
+* Allow rare loot and experience drops, and Enchantment abilities works.
+* Provides the modifier for Tinker's Construct
 
 </div></details>
 
