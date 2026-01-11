@@ -50,7 +50,7 @@
 * R-Click at a start point and an end point to create a Combo chain.
 * L-CLick a combo chain to mine all chained blocks.
 * M-Click at a combo chain to create Combo cluster.
-* L-CLick with a combo cluster to chain blocks under the cluster and mine all chained blocks.
+* L-CLick with a combo cluster to chain blocks overlapping the cluster and mine all chained blocks.
 * R-Click while sneaking to remove a chain or a cluster.
 * Provides the modifier for Tinker's Construct.
 
