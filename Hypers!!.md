@@ -17,7 +17,7 @@
 <details><summary>「Novelcalibur」</summary><div>
 
 * L-Click to kill all nearby entities within your field of view.
-* While sneaking, click to target a single entity. (Configurable)
+* While sneaking, kill a single entity front of you. (Configurable)
 * Allow rare loot and experience drops, and Enchantment abilities work.
 * Provides the modifier for Tinker's Construct.
 
@@ -29,7 +29,7 @@
 <details><summary>「Chroniclock」</summary><div>
 
 * R-Click at a start point and an end point to protect that area.
-* While sneaking, click to select offset position on the face of the block. (Configurable)
+* While sneaking, select offset position on the face of the block. (Configurable)
 * L-Click at a protected area to unprotect it.
 * Stops non-owner block placement and destroying. (Configurable)
 * Depending on config, stops interaction with block like in Adventure mode. (Configurable, disabled by default)
@@ -42,7 +42,7 @@
 <details><summary>「Pickdox」</summary><div>
 
 * L-Click to mine blocks in front of you.
-* While sneaking, click to mine blocks one by one. (Configurable)
+* While sneaking, mine blocks one by one. (Configurable)
 * Can mine fluids. (Configurable)
 * Enchantment abilities work.
 * Dropped items (or experiences) go into your inventory. if not, they go inside this item.
