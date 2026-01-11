@@ -1,8 +1,8 @@
 ### Tutorial
 * Obtain God Sigil from a drop from Wither or some loot chests.
-* Craft Chemical-MAX using a brewing recipe with a God Sigil, throw it at zombies, and obtain Born Soul.
-* Brew Chemical-MAX with Nether Star to obtain Fumetsu Skulls.
-* Assemble Born Souls and Fumetsu Skulls, hold a God Sigil in your hand and R-Click while sneaking to summon Fumetsu Wither. Then log out and obtain Bug Stars.
+* Brew any potion with God Sigil to craft Chemical-MAX, throw it at zombies, and obtain Born Soul.
+* Brew Chemical-MAX with Nether Star to craft Fumetsu Skulls.
+* Assemble Born Souls and Fumetsu Skulls, hold God Sigil in your hand and R-Click while sneaking to summon Fumetsu Wither. Then log out and obtain Bug Stars.
 * Craft Gamacrafter and Z-MAX Materializer, then just enjoy watching the animation while crafting away!
 
 ***
