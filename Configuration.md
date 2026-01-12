@@ -30,7 +30,8 @@
   - Can configure VRX using JEI
 - Seal Hyperlink = true
   - Unable to set Hyperlink items in VRX
-### Items tagged with “hyperdaimc:vrx_banned” cannot be registered with VRX.
+### Item tag
+ - Items tagged with “hyperdaimc:vrx_banned” cannot be registered with VRX.
 
 ## Events
 (All are fired by MinecraftForge.EVENTS_BUS)
