@@ -70,6 +70,7 @@
 * Click on the text to the right to change the supply direction on the current page.
 * Click on the text to the left to switch pages.
 * Click on an item stacked in upper slots to register it.
+* Hyperlink's items cannot be registered. (configurable)
 * If the item is a container, registering the container takes priority. M-Click to register the item itself.
 * Can configure VRX using JEI (or something similar), even if you don't have the actual item. (For items, you can place it directly in your inventory)
 * Click with the same item to increase the item count by the count of the holding item. (Or ten times that count if you hold shift)
