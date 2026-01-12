@@ -1,6 +1,5 @@
 ## Configs useful for Mod customization
 (Can be set in the hyperdaimc-common.toml file and all values are the default values in 1.20.1)
-
 ### [Fumetsu]
 - Enable recipes = true
   - Enable Chemical-MAX and Fumetsu Skull brewing recipes.
@@ -24,7 +23,6 @@
   - Specify tags to ignore when searching recipes
 
 ## VRX settings
-
 ### Configs
 - Just Enough VRX = true
   - Can configure VRX using JEI
@@ -32,6 +30,7 @@
   - Unable to set Hyperlink items in VRX
 ### Item tag
  - Items tagged with “hyperdaimc:vrx_banned” cannot be registered with VRX.
+
 
 ## Events
 (All are fired by MinecraftForge.EVENTS_BUS)
