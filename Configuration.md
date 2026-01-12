@@ -22,6 +22,12 @@
   - Specify recipes to ignore when searching recipes
 - Tag blacklist = [ "forge:ingots", "forge:gems", "forge:storage_blocks", "forge:nuggets", "hyperdaimc:essences", "hyperdaimc:cores", "hyperdaimc:gists", "tconstruct:anvil_metal" ]
   - Specify tags to ignore when searching recipes
+## VRX settings
+### Config
+- Just Enough VRX = true
+  - Can configure VRX using JEI
+- Seal Hyperlink = true
+  - Unable to set Hyperlink items in VRX
 
 ## Events
 (All are fired by MinecraftForge.EVENTS_BUS)
